@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Group Semester Results</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Group Semester Results</h1>
+  </header>
+
+  <section class="controls">
+    <input type="text" id="searchBox" placeholder="Search by name or ID...">
+    <select id="sortSelect">
+      <option value="id">Sort by ID</option>
+      <option value="name">Sort by Name</option>
+      <option value="average">Sort by Average</option>
+    </select>
+  </section>
+
+  <section id="results" class="table-view">
+    <table>
+      <thead>
+        <tr>
+          <th>Student ID</th>
+          <th>Name</th>
+          <th>Math</th>
+          <th>Physics</th>
+          <th>Chemistry</th>
+          <th>Average</th>
+        </tr>
+      </thead>
+      <tbody id="resultsBody">
+        <tr>
+          <td>101</td>
+          <td>Isaak Newton</td>
+          <td>85</td>
+          <td>72</td>
+          <td>91</td>
+          <td class="average"></td>
+        </tr>
+        <tr>
+          <td>102</td>
+          <td>Albert Einstein</td>
+          <td>99</td>
+          <td>58</td>
+          <td>67</td>
+          <td class="average"></td>
+        </tr>
+        <tr>
+          <td>103</td>
+          <td>Max Planck</td>
+          <td>77</td>
+          <td>82</td>
+          <td>88</td>
+          <td class="average"></td>
+        </tr>
+        <tr>
+          <td>104</td>
+          <td>Galileo Galilei</td>
+          <td>87</td>
+          <td>98</td>
+          <td>50</td>
+          <td class="average"></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p id="groupAverage">Group Average: --</p>
+    <small>Report generated on <span id="reportDate"></span></small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
